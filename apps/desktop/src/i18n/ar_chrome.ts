@@ -162,6 +162,9 @@ export const arChrome = {
       profile: 'الملف الشخصي',
       project: 'المشروع',
       archived: 'مؤرشف',
+      source: 'المصدر',
+      hideMessagingChats: 'إخفاء محادثات المراسلة',
+      messagingChatsHidden: 'محادثات المراسلة مخفية',
       resetToDefaults: 'إعادة تعيين إلى الافتراضي',
       expandAll: 'توسيع الكل',
       collapseAll: 'طي الكل',
@@ -592,6 +595,8 @@ export const arChrome = {
       'حُذفت البوابة التي كانت تعمل عليها هذه الطرفية، لذا لا يمكن إعادة فتحها. أغلق علامة التبويب هذه.',
     terminalGatewayNoShellBody:
       'لا توفر هذه البوابة وصولاً إلى الصدفة، لذا لا يمكن إعادة فتح هذه الطرفية. أغلق علامة التبويب هذه.',
+    terminalGatewayTooOldBody: 'إصدار Hermes على هذه البوابة قديم جدًا ولا يدعم الطرفيات البعيدة. حدّث Hermes هناك، ثم افتح طرفية جديدة.',
+    terminalGatewayUnresolvedBody: 'تعذّر على Desktop تحميل البوابات المحفوظة، لذا لا يمكن فتح هذه الطرفية بعد. ستُفتح بمجرد تحميلها.',
     terminalDisconnectedBody: 'انقطع اتصال الطرفية. اضغط Enter لبدء صدفة جديدة؛ يُحفظ سجل التمرير.',
     addToChat: 'إضافة للمحادثة'
   },
